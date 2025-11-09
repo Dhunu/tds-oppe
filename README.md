@@ -32,7 +32,7 @@ Each build job uploads an artifact containing:
 
 ## Contact
 
-Email: your-email@example.com
+Email: 22f1001342@ds.study.iitm.ac.in
 
 ---
 
